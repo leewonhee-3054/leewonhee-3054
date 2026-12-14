@@ -1,10 +1,4 @@
 
-<!-- 상단 인사말 배너 -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,100:3B82F6&height=200&section=header&text=Hello,%20World!&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20%26%20Embedded%20EV%20Charging%20Engineer&descAlignY=60&descSize=18" width="100%" />
-
-
-</div>
-
 ---
 
 ### 📊 Stats & Problem Solving
@@ -35,7 +29,7 @@
 
 ### 💼 Career & Embedded Work Experience
 
-#### 🏢 **GLOCHARDTECH** — S/W 팀
+#### 🏢 **GLOQUADTECH** — S/W 팀
 - `(2026.07 ~ ing)` **S/W 팀 연구원**
 - `(2026.03 ~ 2026.06)` **S/W 팀 인턴**
 
