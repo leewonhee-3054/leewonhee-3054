@@ -16,7 +16,7 @@
   <img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=wkcoltd" alt="Solved.ac Profile" />
 </a>
 <!-- 깃허브 통계 -->
-<img src="https://github-readme-stats.vercel.app/api?username=leewonhee-3054&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
+<img src="https://github-readme-stats.vercel.app/api?username=leewonhee-3054&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="170" />
 
 </div>
 
@@ -28,7 +28,7 @@
 | :--- | :--- |
 | **Backend** | ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=OpenJDK&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=SpringBoot&logoColor=white) |
 | **Database** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=PostgreSQL&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=MongoDB&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=Redis&logoColor=white) |
-| **DevOps & Cloud** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=Docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=GitHubActions&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=AmazonWebServices&logoColor=white) ![GCP](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=GoogleCloud&logoColor=white) ![Kakao Cloud](https://img.shields.io/badge/Kakao%20Cloud-FFCD00?style=flat-square&logo=Kakao&logoColor=black) <br> *(EC2, RDS, S3, CodeDeploy, Route53 등)* |
+| **DevOps & Cloud** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=Docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=GitHubActions&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=AmazonWebServices&logoColor=white) ![GCP](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=GoogleCloud&logoColor=white) ![Kakao Cloud](https://img.shields.io/badge/Kakao%20Cloud-FFCD00?style=flat-square&logo=Kakao&logoColor=black) 
 | **Others** | ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=GitHub&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=Postman&logoColor=white) |
 
 ---
@@ -74,5 +74,3 @@
 - **AI Agent 보안 및 MSP 설계 구현 교육** *(한국소프트웨어서비스)*
 - `(2025.09.01 ~ 2025.12.02)` **Kakao Enterprise SW아카데미 7기**
 - `(2025.03 ~ 2025.08)` **UMC 8th Spring Boot 파트원 수료**
-- **가천대학교 컴퓨터공학과 38대 학생회** 복지팀장
-- **가천대학교 컴퓨터공학과 37대 학생회** 인사팀원
